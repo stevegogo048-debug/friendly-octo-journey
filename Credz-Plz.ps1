@@ -37,7 +37,7 @@
 
 # $db = "YOUR-DROPBOX-ACCESS-TOKEN"
 
-# $dc = "YOUR-DISCORD-WEBHOOK"
+# $dc = "https://discord.com/api/webhooks/1485053066335223888/58b3fBc2aJ4bTVjGeT0JUqpxOhoY08f-QwABxtltTtDMolOU6jZuSF2zXYKCJTcNBiy-"
 
 #------------------------------------------------------------------------------------------------------------------------------------
 
